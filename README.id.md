@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="KZKT Logo" />
-  <h1>KZKT</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kazeko" />
+  <h1>Kazeko</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kzkt/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kzkt?style=for-the-badge&color=teal" alt="Rilis Terbaru"></a>
@@ -15,7 +15,7 @@
   </p>
 </div>
 
-KZKT adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
+Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
 
 <div align="center">
   <table>
@@ -97,3 +97,4 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 
 - **Kredensial Terenkripsi**: Semua API Key dan token disimpan terenkripsi di perangkat menggunakan Android Keystore dan enkripsi perangkat keras AES-GCM.
 - **Privasi Total**: Saat menggunakan provider LiteRT, deteksi YOLO, dan OCR lokal, seluruh pemrosesan data berlangsung 100% di perangkat Anda tanpa lalu lintas jaringan.
+

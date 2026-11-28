@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="KZKT Logo" />
-  <h1>KZKT</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Kazeko Logo" />
+  <h1>Kazeko</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kzkt/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kzkt?style=for-the-badge&color=teal" alt="Latest Release"></a>
@@ -15,7 +15,7 @@
   </p>
 </div>
 
-KZKT is a native Android application for automatic manga and comic translation. It detects speech bubbles on-page using on-device AI, translates text using your preferred LLM provider (or 100% offline via LiteRT on-device GPU models), erases original Japanese/Korean/Chinese text strokes, and renders natural, styled translations directly onto the page.
+Kazeko is a native Android application for automatic manga and comic translation. It detects speech bubbles on-page using on-device AI, translates text using your preferred LLM provider (or 100% offline via LiteRT on-device GPU models), erases original Japanese/Korean/Chinese text strokes, and renders natural, styled translations directly onto the page.
 
 <div align="center">
   <table>
@@ -46,7 +46,7 @@ KZKT is a native Android application for automatic manga and comic translation. 
 - **Touch-up Editor for Phones**: Six tools (Select, Brush, Inpaint, Text, Bubble, Picture) with compact panels that scroll. Inpaint or restore the original with a brush, or restore the whole page at once; draw speech bubbles with a draggable tail; add pictures and crop, rotate, fade or reorder them against the text (PRO).
 - **Manual Pages**: Letter pages by hand without translating: pick images from Gallery or Files, or a PDF, CBZ, ZIP or EPUB, and move between the pages with arrows that save as you go.
 - **Custom Fonts**: Import `.ttf`, `.otf`, `.ttc` or `.woff` fonts, or a ZIP bundle of them (folders and ZIPs inside are searched), and pick them per bubble or as the default for translated pages.
-- **Instant PDF Reader**: Lazy-loaded page-by-page rendering for large translated PDF documents.
+- **Instant PDF Reader**: Lazy-loaded page-by-page rendering for large translated PDF documents. Translated PDF pages can be edited from the reader and the PDF is rebuilt.
 - **Glossary & Translation Memory**: Custom terminology dictionary to enforce character names and recurring terms.
 - **Background Worker & Auto-Updater**: Translations continue in the background via WorkManager, with built-in auto-update checking for new GitHub releases.
 
@@ -102,9 +102,10 @@ Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-
 
 ## Open-Source Acknowledgments
 
-KZKT is made possible by open-source technologies and community projects:
+Kazeko is made possible by open-source technologies and community projects:
 
 - [Google AI Edge LiteRT](https://ai.google.dev/edge/litert) for on-device LLM acceleration.
 - [OpenCV Android SDK](https://opencv.org/) for computer vision and inpainting.
 - [ONNX Runtime](https://onnxruntime.ai/) for YOLO inference.
 - [Google ML Kit](https://developers.google.com/ml-kit) for text recognition.
+
