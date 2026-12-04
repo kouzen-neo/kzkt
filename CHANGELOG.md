@@ -4,6 +4,58 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.3.0] - 2026-12-04
+
+### Added
+
+- **Smaller exports.** Export CBZ and Export PDF first ask for the page quality (CBZ: Original,
+  High, Balanced, Small; PDF: Standard, Balanced, Small), a page width limit (for example 1600 px
+  for phones) and whether black-and-white pages are stored in grayscale. Kazeko remembers the
+  choice. Only the exported file changes, never the translated pages. A CBZ page is kept as it
+  was when re-encoding would not make it smaller, and the message after an export shows the new
+  size next to the old one.
+- **Kazeru's own detector.** Kazeko now finds bubbles and text with the same text-segmentation
+  model as Kazeru. Kazeru Fast (8 MB) comes with the app and is the default; Kazeru Accurate
+  (18 MB) is an optional download in Settings > Pipeline for dense or overlapping text. Both find
+  speech bubbles and text outside bubbles in one pass, and touching bubbles are split into
+  separate boxes. The earlier detector stays as Kazeru Old.
+- **Detect in the editor** finds bubbles and free text together with Kazeru Fast or Accurate.
+- With Kazeru Fast or Accurate the original text is erased along the lettering the detector
+  found, also in coloured and jagged bubbles, and text is centred in the bubble's real shape
+  (tails are left out), as in Kazeru.
+- The models list on Translate shows the detector in use.
+- **Batch edit Size** sets a scale of each box's own size, one size in pixels for every box, or
+  Auto (each box fits its own).
+- Translating without LaMa asks first each time: LaMa cleans text over artwork, screentones and
+  colour much better but erases more slowly; **Continue with Telea** translates at once.
+
+### Changed
+
+- **Exported PDFs store JPEG pages.** Export PDF from History now keeps each page as a JPEG
+  (Standard is quality 90) instead of an uncompressed copy, and every page shows at one width.
+- **Kazeru Fast and Accurate box each paragraph of text.** Touching bubbles get one box each, a
+  balloon holding several sentences is shared out so no sentence is translated twice, and bubbles
+  the model only half saw are found on the page itself. Text outside bubbles is always
+  translated with them; the Translate Free Text setting now shows, and applies, for Kazeru Old
+  only.
+- **Lettering.** Lines are balanced so a bubble does not end in a single short word, whole words
+  are preferred over hyphenated ones, and text sizes stay close to each other across a page
+  instead of one short line filling a big bubble. Text outside bubbles over busy or gray art gets
+  a stronger outline.
+- **Cleaning.** LaMa works at the page's own resolution, so screentones and thin lines stay
+  sharp, and sees more of the page around text outside bubbles. Letters at the edge of a text
+  box are erased whole.
+
+### Fixed
+
+- **Cancel stops at once.** Cancel now drops a request to the AI that is still running, instead
+  of waiting for its whole answer, and the page being translated is not written half done.
+  Pages already finished are kept.
+- **Answers land in the right bubble.** An AI answer can only fill the bubbles of the request it
+  belongs to; text under a bubble number that was not sent no longer ends up in another bubble.
+- **Very large bubbles stay readable.** Large bubbles and dense paragraphs are sent two at a time
+  and are enlarged less, so the rest of the request is no longer shrunk until it is unreadable.
+
 ## [v3.2.0] - 2026-11-29
 
 ### Added
