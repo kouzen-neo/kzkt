@@ -3,7 +3,7 @@
   <h1>Kazeko</h1>
 
   <p>
-    <a href="https://github.com/kouzen-neo/kzkt/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kzkt?style=for-the-badge&color=teal" alt="Latest Release"></a>
+    <a href="https://github.com/kouzen-neo/kazeko/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeko?style=for-the-badge&color=teal" alt="Latest Release"></a>
     <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-API%2026%2B-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK"></a>
     <a href="https://ai.google.dev/edge/litert"><img src="https://img.shields.io/badge/Google_LiteRT-GPU_Accelerated-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" alt="LiteRT"></a>
     <a href="https://opencv.org/"><img src="https://img.shields.io/badge/OpenCV-v4.10.0-5C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"></a>
@@ -20,14 +20,16 @@ Kazeko is a native Android application for automatic manga and comic translation
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33%"><b>Translate Screen</b></td>
-      <td align="center" width="33%"><b>History Screen</b></td>
-      <td align="center" width="33%"><b>Settings Screen</b></td>
+      <td align="center" width="25%"><b>Translate</b></td>
+      <td align="center" width="25%"><b>Editor</b></td>
+      <td align="center" width="25%"><b>History</b></td>
+      <td align="center" width="25%"><b>Settings</b></td>
     </tr>
     <tr>
-      <td align="center" width="33%"><img src="docs/screenshots/translate.png" width="100%" alt="Translate Screen"></td>
-      <td align="center" width="33%"><img src="docs/screenshots/history.png" width="100%" alt="History Screen"></td>
-      <td align="center" width="33%"><img src="docs/screenshots/settings.png" width="100%" alt="Settings Screen"></td>
+      <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/translate-dark.webp"><img src="docs/screenshots/translate.webp" width="100%" alt="Translate"></picture></td>
+      <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/editor-dark.webp"><img src="docs/screenshots/editor.webp" width="100%" alt="Editor"></picture></td>
+      <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/history-dark.webp"><img src="docs/screenshots/history.webp" width="100%" alt="History"></picture></td>
+      <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/settings-dark.webp"><img src="docs/screenshots/settings.webp" width="100%" alt="Settings"></picture></td>
     </tr>
   </table>
 </div>
@@ -54,7 +56,7 @@ Kazeko is a native Android application for automatic manga and comic translation
 
 ## Download & Installation
 
-Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-neo/kzkt/releases/latest)**.
+Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-neo/kazeko/releases/latest)**.
 
 ### Which APK should I download?
 
