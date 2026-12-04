@@ -111,3 +111,9 @@ Kazeko is made possible by open-source technologies and community projects:
 - [ONNX Runtime](https://onnxruntime.ai/) for YOLO inference.
 - [Google ML Kit](https://developers.google.com/ml-kit) for text recognition.
 
+
+---
+
+## Community
+
+Questions, bugs and ideas: [Discord](https://discord.gg/ghD2aAU6nM) or [Facebook](https://www.facebook.com/yannkiniku).

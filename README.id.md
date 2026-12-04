@@ -100,3 +100,9 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 - **Kredensial Terenkripsi**: Semua API Key dan token disimpan terenkripsi di perangkat menggunakan Android Keystore dan enkripsi perangkat keras AES-GCM.
 - **Privasi Total**: Saat menggunakan provider LiteRT, deteksi YOLO, dan OCR lokal, seluruh pemrosesan data berlangsung 100% di perangkat Anda tanpa lalu lintas jaringan.
 
+
+---
+
+## Komunitas
+
+Pertanyaan, bug dan ide: [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook](https://www.facebook.com/yannkiniku).
