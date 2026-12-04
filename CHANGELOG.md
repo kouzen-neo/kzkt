@@ -31,6 +31,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **Smaller app.** Kazeru Old (the earlier YOLO detector) is no longer inside the app: it is a
+  52 MB download in Settings > Pipeline, like Kazeru Accurate. If Kazeru Old was picked, Kazeru
+  Fast runs until it is downloaded. The old detector is also no longer loaded at start when
+  another one is picked.
 - **Exported PDFs store JPEG pages.** Export PDF from History now keeps each page as a JPEG
   (Standard is quality 90) instead of an uncompressed copy, and every page shows at one width.
 - **Kazeru Fast and Accurate box each paragraph of text.** Touching bubbles get one box each, a

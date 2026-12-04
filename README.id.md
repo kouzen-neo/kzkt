@@ -41,7 +41,7 @@ Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan ko
 - **Format Input Lengkap**: Terjemahkan gambar tunggal, folder penuh, seleksi banyak gambar sekaligus, arsip (ZIP / CBZ / EPUB), hingga dokumen PDF — dengan sistem **PDF masuk → PDF terjemahan keluar**.
 - **100% Offline AI di Perangkat (Google LiteRT)**: Terjemahkan tanpa internet dan tanpa API Key menggunakan akselerasi native GPU Adreno OpenCL (Gemma 4, Qwen 3, Gemma 3).
 - **Dukungan Cloud LLM Luas**: Google Gemini, Anthropic (Claude), OpenAI (GPT), OpenRouter, Zen, OpenCode Go, atau endpoint custom OpenAI-compatible mana pun (Ollama, LM Studio, LocalAI, vLLM).
-- **Deteksi Balon Kata YOLO On-Device**: Kaskade ONNX 3 tahap mendeteksi balon dialog lokal secara instan tanpa mengunggah gambar ke server luar.
+- **Deteksi Balon dan Teks di Perangkat**: Kazeru Fast (sudah ada di aplikasi) atau Kazeru Accurate (unduhan 18 MB) menemukan balon kata dan teks di luar balon sekaligus, langsung di HP. Detektor YOLO lama, Kazeru Old, jadi unduhan opsional 52 MB.
 - **Multi-Script Local OCR**: Pengenalan teks Google ML Kit untuk Bahasa Jepang, Latin, Korea, dan Mandarin dengan kemampuan deteksi area teks bebas.
 - **Tipografi Cerdas & Inpainting**: Inpainting OpenCV multi-core tanpa jeda, pembungkusan teks kurva elips diamond, perataan vertikal optik, dan pemenggalan suku kata otomatis.
 - **Reader & Editor Touch-up Bawaan**: Baca hasil per halaman atau scroll vertikal ala webtoon, dan ketuk balon kata mana pun untuk mengedit teks secara langsung.
@@ -75,7 +75,7 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 [ Gambar / Manga / PDF ]
            │
            ▼
-[ 1. Deteksi Balon YOLO (ONNX) ]     ──> Mendeteksi posisi balon kata di perangkat
+[ 1. Kazeru Fast / Accurate (ONNX) ] ──> Menemukan balon dan teks bebas di perangkat
            │
            ▼
 [ 2. OCR Multi-Bahasa (ML Kit) ]     ──> Ekstraksi teks (Jepang, Korea, Mandarin, Latin)
@@ -98,7 +98,7 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 ## Privasi & Keamanan
 
 - **Kredensial Terenkripsi**: Semua API Key dan token disimpan terenkripsi di perangkat menggunakan Android Keystore dan enkripsi perangkat keras AES-GCM.
-- **Privasi Total**: Saat menggunakan provider LiteRT, deteksi YOLO, dan OCR lokal, seluruh pemrosesan data berlangsung 100% di perangkat Anda tanpa lalu lintas jaringan.
+- **Privasi Total**: Saat menggunakan provider LiteRT, deteksi di perangkat, dan OCR lokal, seluruh pemrosesan data berlangsung 100% di perangkat Anda tanpa lalu lintas jaringan.
 
 
 ---

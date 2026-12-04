@@ -41,7 +41,7 @@ Kazeko is a native Android application for automatic manga and comic translation
 - **Wide Input Formats**: Translate single images, whole folders, multi-image selections, archives (ZIP / CBZ / EPUB), and PDF documents — with **PDF in → translated PDF out**.
 - **100% Offline On-Device AI (Google LiteRT)**: Translate without internet or API keys using native Qualcomm Adreno OpenCL GPU acceleration (Gemma 4, Qwen 3, Gemma 3).
 - **Multi-Cloud LLM Support**: Google Gemini, Anthropic (Claude), OpenAI (GPT), OpenRouter, Zen, OpenCode Go, or any custom OpenAI-compatible endpoint (Ollama, LM Studio, LocalAI, vLLM).
-- **On-Device YOLO Speech Bubble Detection**: 3-stage ONNX cascade detects dialogue bubbles locally without sending images to external servers.
+- **On-Device Bubble and Text Detection**: Kazeru Fast (in the app) or Kazeru Accurate (18 MB download) finds speech bubbles and text outside them in one pass, on the phone. The earlier YOLO detector, Kazeru Old, is an optional 52 MB download.
 - **Multi-Script Local OCR**: ML Kit text recognition for Japanese, Latin, Korean, and Chinese with free-text region detection.
 - **Intelligent Typography & Inpainting**: Multi-core lock-free OpenCV inpainting with diamond-shaped elliptical text wrapping, optical vertical centering, and syllable hyphenation.
 - **In-App Reader & Touch-up Editor**: View translated results in single-page or continuous webtoon mode, and tap any bubble to edit text directly.
@@ -75,7 +75,7 @@ Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-
 [ Input image / manga page / PDF ]
            │
            ▼
-[ 1. YOLO Bubble Detection (ONNX) ] ──> Locates dialogue bubbles on-device
+[ 1. Kazeru Fast / Accurate (ONNX) ] ──> Finds bubbles and free text on-device
            │
            ▼
 [ 2. Multi-Script OCR (ML Kit) ]    ──> Extracts text (Japanese, Korean, Chinese, Latin)
@@ -98,7 +98,7 @@ Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-
 ## Privacy & Security
 
 - **Encrypted Credentials**: All API keys and tokens are encrypted on-device using Android Keystore and hardware-backed AES-GCM encryption.
-- **Local AI Privacy**: When using the LiteRT provider, YOLO detection, and ML Kit OCR, all processing occurs 100% on your device with zero network traffic.
+- **Local AI Privacy**: When using the LiteRT provider, on-device detection, and ML Kit OCR, all processing occurs 100% on your device with zero network traffic.
 
 ---
 
@@ -108,7 +108,7 @@ Kazeko is made possible by open-source technologies and community projects:
 
 - [Google AI Edge LiteRT](https://ai.google.dev/edge/litert) for on-device LLM acceleration.
 - [OpenCV Android SDK](https://opencv.org/) for computer vision and inpainting.
-- [ONNX Runtime](https://onnxruntime.ai/) for YOLO inference.
+- [ONNX Runtime](https://onnxruntime.ai/) for the detectors and LaMa.
 - [Google ML Kit](https://developers.google.com/ml-kit) for text recognition.
 
 
