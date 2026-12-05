@@ -4,6 +4,15 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.3.1] - 2026-12-05
+
+### Fixed
+
+- Settings no longer closes with a crash when the keyboard opens while the model list is shown:
+  the list is kept short enough to fit above the keyboard.
+- High-resolution pages need far fewer requests: large bubbles are sent as many to a request as
+  fit at full size, instead of two at a time (same change as Kazeru).
+
 ## [v3.3.0] - 2026-12-04
 
 ### Added
